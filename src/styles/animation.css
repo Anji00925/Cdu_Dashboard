@@ -1,0 +1,144 @@
+/* Container for intro cards
+.intro-container {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  padding: 40px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Card styling */
+/* Container */
+.intro-container {
+  text-align: center;
+  padding: 50px 15px;
+  max-width: 1000px;
+  margin: 0 auto;
+  background-color: #F5F5F5;
+}
+
+/* Title */
+.intro-title {
+  font-family: "Poppins", sans-serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1E3A8A;
+  margin-bottom: 15px;
+}
+
+/* Subtitle */
+.intro-subtitle {
+  font-family: "Inter", sans-serif;
+  font-size: 1.15rem;
+  color: #555;
+  margin-bottom: 40px;
+  line-height: 1.5;
+}
+
+/* Highlight Grid */
+.highlight-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 30px;
+}
+
+/* Individual Card */
+.highlight-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 25px 20px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  opacity: 0;
+  transform: translateY(25px);
+  transition: transform 0.4s ease, box-shadow 0.4s ease, background-color 0.3s ease;
+}
+
+/* Card Hover Effect */
+.highlight-card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+/* Icon in Card */
+.highlight-card .icon {
+  margin-bottom: 15px;
+  transition: transform 0.4s ease;
+}
+
+.highlight-card:hover .icon {
+  transform: scale(1.15) translateY(-5px);
+}
+
+/* Card Title */
+.highlight-card h3 {
+  color: #1E3A8A;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+
+/* Fade-in Animation */
+.fade-in {
+  animation: fadeUp 0.8s forwards;
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* CTA Text */
+.cta-text {
+  margin-top: 40px;
+  font-size: 1rem;
+  color: #555;
+  font-family: "Inter", sans-serif;
+}
+
+/* ------------------- Mobile Responsiveness ------------------- */
+@media screen and (max-width: 768px) {
+  .intro-title {
+    font-size: 2rem;
+  }
+
+  .intro-subtitle {
+    font-size: 1rem;
+  }
+
+  .highlight-grid {
+    gap: 20px;
+  }
+
+  .highlight-card {
+    padding: 20px 15px;
+  }
+
+  .highlight-card h3 {
+    font-size: 1.1rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .intro-title {
+    font-size: 1.6rem;
+  }
+
+  .intro-subtitle {
+    font-size: 0.95rem;
+  }
+
+  .highlight-grid {
+    gap: 15px;
+  }
+
+  .highlight-card h3 {
+    font-size: 1rem;
+  }
+
+  .cta-text {
+    font-size: 0.9rem;
+  }
+}
